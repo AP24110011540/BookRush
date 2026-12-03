@@ -1,0 +1,85 @@
+
+/* BOOKRUSH - GLOBAL THEME */
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #F6F1E8;
+}
+
+/* HEADINGS */
+
+.label {
+    -fx-text-fill: #172B4D;
+}
+
+/* BUTTONS */
+
+.button {
+    -fx-background-color: #172B4D;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 11px 22px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #E68A45;
+}
+
+/* INPUT FIELDS */
+
+.text-field,
+.password-field,
+.text-area,
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #DDD4C6;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-padding: 9px;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused,
+.password-field:focused,
+.text-area:focused {
+    -fx-border-color: #E68A45;
+}
+
+/* TABLES */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E5DED3;
+    -fx-border-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #172B4D;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #F3DCC7;
+}
+
+/* TITLES */
+
+.page-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172B4D;
+}
+
+/* SECONDARY TEXT */
+
+.secondary-text {
+    -fx-text-fill: #777777;
+}
